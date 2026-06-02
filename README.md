@@ -14,3 +14,8 @@
 - Miniconda3 py313_26.1.1 (version python 3.13.12)
 - VS Code (version last updated)
 - Google Chrome (version last updated)
+
+### Library Requirements
+
+- Streamlit 1.57.0
+- Plotly 6.7.0
